@@ -7,4 +7,4 @@
 
 ***
 ### 使用方式
-右键可打开输入代码的界面，输入相应的代码可通过红石激活之即可启动执行代码。
+右键可打开输入代码的[界面](https://github.com/RobertIndie/Codeic/wiki/GUI_ExecuteBlock)，输入相应的代码可通过红石激活之即可启动执行代码。
